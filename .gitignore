@@ -1,0 +1,6 @@
+.env
+user.properties
+bin/
+*.class
+.metadata/
+.settings/
